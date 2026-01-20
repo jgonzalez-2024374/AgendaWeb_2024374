@@ -1,0 +1,215 @@
+.login-body {
+    min-height: 100svh;
+    background-image: url('../img/fondo.png');
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+}
+
+
+.login-container {
+    background-color: rgba(255, 255, 255, 0.347);
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.888);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 300px;
+    text-align: center;
+}
+
+.login-title {
+    margin: 0;
+    font-size: 16px;
+    text-align: left;
+}
+
+.login-input {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    border-color: transparent;
+    background-color: transparent;
+    border-bottom: white 2px solid;
+}
+
+
+.btnIngresar {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: orangered;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: 'Robot';
+}
+
+p {
+    margin: 10px 0 0 0;
+    font-size: 14px;
+}
+
+a {
+    color: orangered;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+
+.contactos-body {
+    min-height: 100svh;
+    background-image: url('../img/fondo.png');
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.navbar {
+    background-color: transparent;
+    border: white 3px solid;
+    border-radius: 10px;
+}
+
+.nav-link {
+    color: white !important;
+    font-family: 'Robot', sans-serif;
+    font-weight: 100;
+    font-size: 1.2rem;
+}
+
+.navbar-toggler {
+    border-color: white;
+}
+
+.logout-icon {
+    height: auto;
+    width: 3svh;
+}
+
+.favorite-title {
+    text-align: center;
+    color: white;
+    font-family: 'Robot';
+    margin-top: 4svh;
+}
+
+
+#formularioAgregar {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+    padding: 0 15px;
+}
+
+
+.form-container {
+    width: 100%;
+    max-width: 320px;
+    background-color: transparent;
+    backdrop-filter: blur(6px);
+    padding: 5px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px orangered;
+    border: 1px solid rgba(255, 255, 255, 0.767);
+}
+
+
+.form-container>button {
+    width: 100%;
+    padding: 12px;
+    background-color: transparent;
+    border: transparent;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    color: orangered;
+    font-size: x-large;
+}
+
+#form label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: orangered;
+    font-weight: 500; 
+}
+
+
+#form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    background-color: transparent;
+    border-bottom: orangered 2px solid;
+    font-size: 14px;
+}
+
+
+#form button {
+    width: 100%;
+    padding: 11px;
+    background-color: transparent;
+    border: orangered 2px solid;
+    border-radius: 10px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+
+}
+
+.form-control {
+    color: white;
+}
+
+#tablaContactos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-family: Arial, sans-serif;
+
+}
+
+#tablaContactos th,
+#tablaContactos td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+    background-color:rgba(0, 0, 0, 0.795);
+    color: white;
+}
+
+#tablaContactos button {
+    border: none;
+    padding: 6px 10px;
+    margin: 2px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+}
+
+button[onclick^="editar"] {
+    background-color: yellow;
+    color: white;
+}
+
+button[onclick^="eliminar"] {
+    background-color: orangered;
+    color: white;
+}
+
+button[onclick^="toggleFavorito"] {
+    background-color: transparent;
+    color: black;
+}
